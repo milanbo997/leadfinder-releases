@@ -1,0 +1,2 @@
+# leadfinder-releases
+Leadfinder installer
